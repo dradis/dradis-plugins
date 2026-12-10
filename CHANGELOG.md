@@ -1,3 +1,7 @@
+[v#.#.#] ([month] [YYYY])
+  - Use the main app's `track_export` to track report exports
+  - Audit: record exporter file downloads as `file.downloaded`
+
 v5.5.0 (November 2026)
   - No changes
 
